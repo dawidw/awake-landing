@@ -2,6 +2,14 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>Awake</title>
+    <item>
+      <title>1.1.0</title>
+      <sparkle:version>1.1.0</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://awake.dawidw.pl/dl/Awake-1.1.0.dmg" sparkle:edSignature="5/kUURN8rnvhTHBNwTAEYgnn6FtQWXwK1vCP/H1IsxeM6yfwoEEGNPADNx7oc6A9CrtKgr4Hoi1oJ/3O5hZWAQ==" length="1991521" type="application/octet-stream"/>
+    </item>
+
     <link>https://awake.dawidw.pl/</link>
     <description>Awake updates</description>
     <language>en</language>
